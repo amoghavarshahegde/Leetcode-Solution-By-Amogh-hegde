@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2233-maximum-product-after-k-increments](https://github.com/amoghavarshahegde/Leetcode-Solution-By-Amogh-hegde/tree/master/2233-maximum-product-after-k-increments) |
 | [2348-number-of-zero-filled-subarrays](https://github.com/amoghavarshahegde/Leetcode-Solution-By-Amogh-hegde/tree/master/2348-number-of-zero-filled-subarrays) |
 | [2363-merge-similar-items](https://github.com/amoghavarshahegde/Leetcode-Solution-By-Amogh-hegde/tree/master/2363-merge-similar-items) |
+| [2425-bitwise-xor-of-all-pairings](https://github.com/amoghavarshahegde/Leetcode-Solution-By-Amogh-hegde/tree/master/2425-bitwise-xor-of-all-pairings) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/amoghavarshahegde/Leetcode-Solution-By-Amogh-hegde/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2596-check-knight-tour-configuration](https://github.com/amoghavarshahegde/Leetcode-Solution-By-Amogh-hegde/tree/master/2596-check-knight-tour-configuration) |
 | [2601-prime-subtraction-operation](https://github.com/amoghavarshahegde/Leetcode-Solution-By-Amogh-hegde/tree/master/2601-prime-subtraction-operation) |
@@ -477,6 +478,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1025-divisor-game](https://github.com/amoghavarshahegde/Leetcode-Solution-By-Amogh-hegde/tree/master/1025-divisor-game) |
 | [2396-strictly-palindromic-number](https://github.com/amoghavarshahegde/Leetcode-Solution-By-Amogh-hegde/tree/master/2396-strictly-palindromic-number) |
+| [2425-bitwise-xor-of-all-pairings](https://github.com/amoghavarshahegde/Leetcode-Solution-By-Amogh-hegde/tree/master/2425-bitwise-xor-of-all-pairings) |
 ## Simulation
 |  |
 | ------- |
@@ -519,6 +521,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0461-hamming-distance](https://github.com/amoghavarshahegde/Leetcode-Solution-By-Amogh-hegde/tree/master/0461-hamming-distance) |
 | [2206-divide-array-into-equal-pairs](https://github.com/amoghavarshahegde/Leetcode-Solution-By-Amogh-hegde/tree/master/2206-divide-array-into-equal-pairs) |
 | [2351-first-letter-to-appear-twice](https://github.com/amoghavarshahegde/Leetcode-Solution-By-Amogh-hegde/tree/master/2351-first-letter-to-appear-twice) |
+| [2425-bitwise-xor-of-all-pairings](https://github.com/amoghavarshahegde/Leetcode-Solution-By-Amogh-hegde/tree/master/2425-bitwise-xor-of-all-pairings) |
 | [3370-smallest-number-with-all-set-bits](https://github.com/amoghavarshahegde/Leetcode-Solution-By-Amogh-hegde/tree/master/3370-smallest-number-with-all-set-bits) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/amoghavarshahegde/Leetcode-Solution-By-Amogh-hegde/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 ## Counting
